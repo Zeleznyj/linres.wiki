@@ -2,7 +2,7 @@ k_resolved mode
 ================
 
 The k-resolved mode outputs the result on a mesh of k-points instead of the integrated result. So far, it's possible to use a 2d grid
-(plane) or a 3d grid spanning the unit cell in reciprocal space. The input is described `here <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Input>`__.
+(plane) or a 3d grid spanning the unit cell in reciprocal space. The input is described `here <https://github.com/zeleznyj/linres/wiki/Input>`__.
 
 The result is written using the stream unformatted output. This format is not human readable!. You can load the result into python using the
 numpy fromfile function and then reshape using the reshape function to the correct shape.

@@ -4,7 +4,7 @@ To download the code, use the command:
 
 ::
 
-    git clone --recurse-submodules https://zeleznyj@bitbucket.org/zeleznyj/wannier-linear-response.git 
+    git clone --recurse-submodules https://github.com/zeleznyj/linres.git 
 
 This ensures that you download json-fortran submodule. 
 

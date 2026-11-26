@@ -95,7 +95,7 @@ The individual keywords are:
         In this example, the Fermi levels [0.3,0.4,0.5,0.6,0.7] would be taken.  Note that if an even number of Fermi levels is requested, then the number of Fermi levels is increased by one so that Ef is in the list of Fermi levels.
 
 - **formulas**: (Required) A list of formulas to be calculated. The formulas are specified by their label, as specified `here
-  <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Kubo>`__. 
+  <https://github.com/zeleznyj/linres/wiki/Kubo>`__. 
   - Define either one formula
 
         ::

@@ -12,7 +12,7 @@ Download the development version of the program by
 
 ::
 
-    git clone https://bitbucket.org/zeleznyj/wannier-linear-response.git -b devel
+    git clone https://github.com/zeleznyj/linres.git -b devel
 
 The program uses a json-fortran library for parsing the input file. Download `json-fortran <https://github.com/jacobwilliams/json-fortran>`__ and compile it first. Set the location of the json-fortran library in the makefile. Then use make to compile:
 
@@ -22,11 +22,11 @@ The program uses a json-fortran library for parsing the input file. Download `js
 
 How to use the code
 --------------------
-See `here <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Compilation>`__ for description on how to compile the code.
+See `here <https://github.com/zeleznyj/linres/wiki/Compilation>`__ for description on how to compile the code.
 
-See `here <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Input>`__ for a description of the new input format.
+See `here <https://github.com/zeleznyj/linres/wiki/Input>`__ for a description of the new input format.
 
-See `here <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Kubo_devel>`__ for a description of the Kubo formulas.
+See `here <https://github.com/zeleznyj/linres/wiki/Kubo>`__ for a description of the Kubo formulas.
 
 Run the code with 
 ::

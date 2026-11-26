@@ -1,7 +1,7 @@
 Linear response
 ================
 
-New version of the code available, see `here <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Devel>`__ for description.
+New version of the code available, see `here <https://github.com/zeleznyj/linres/wiki/Devel>`__ for description.
 
 Code for calculating linear response properties based on tight-binding Hamiltonians. It is mainly used with tight-binding Hamiltonians obtained from wannier90, but any tight-binding can be used. A python program for generating sd models that is also interfaced to the linear response code is also included.
 
@@ -58,7 +58,7 @@ Example:
     0 #number of projections on atoms
     0 1 2 3 4 5 6 7 8
 
-See `here <https://bitbucket.org/zeleznyj/wannier-linear-response/wiki/Kubo>`_ for description of the various Kubo formulas.
+See `here <https://github.com/zeleznyj/linres/wiki/Kubo>`_ for description of the various Kubo formulas.
 
 **Filename: input_latt**
 
