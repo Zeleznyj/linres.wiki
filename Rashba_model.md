@@ -29,3 +29,6 @@ vectors. Note that the lattice vectors only matter here in that they define the 
   }
  }
 ```
+
+
+By default, the k-points are shifted by $`-(\mathbf{b}_1+\mathbf{b}_2)/2`$, where $`\mathbf{b}_i`$ are the reciprocal lattice vectors, so that the k-point grid is centred at $`\mathbf{k}=0`$ (the model is not periodic in k-space). This can be switched off with `"shift_k": false` in the model.Rashba section.
