@@ -132,8 +132,8 @@ Products of operators, such as the spin current $`\{s, v\}/2`$, are calculated f
 - **Orbital moment:** it includes only the on-site, atom-centred part of $`L`$.
 - **Position integrals:** OpenMX calculates them on its real-space grid. They are therefore slightly less accurate than $`H`$ and $`S`$ (relative error about $`10^{-5}`$). The converter symmetrizes them. This affects only `v_type: full`.
 - **Basis size:** the PAO basis is usually larger than a Wannier basis (e.g. 2 × 25 spinor orbitals for Pt with s2p2d2f1, against 18 Wannier functions), so the calculation per k-point is slower. On the other hand, no Wannierization is needed, and the result does not depend on a choice of energy window or projections.
-- **Validation:** for a closer comparison with OpenMX's optical conductivity (CDDF) and with the Wannier (CWF) model, see `docs/openmx/openmx_pao_validation.md` in the repository.
+- **Validation:** for a closer comparison with OpenMX's optical conductivity (CDDF) and with the Wannier (CWF) model, see [OpenMX_PAO_validation](OpenMX_PAO_validation).
 
-More technical documentation is in the repository:
-- [docs/openmx/openmx_pao_model.md](https://github.com/zeleznyj/linres/blob/master/docs/openmx/openmx_pao_model.md): file format, conventions, implementation;
-- [OPENMX.md](https://github.com/zeleznyj/linres/blob/master/OPENMX.md): comparison with the OpenMX Wannier (CWF) model `openmx`.
+More technical documentation:
+- [OpenMX_PAO_code](OpenMX_PAO_code): file format, conventions, implementation;
+- [OpenMX model](openmx_model): comparison with the OpenMX Wannier (CWF) model `openmx`.

@@ -67,7 +67,7 @@ Implemented models
 The code is mainly intended to be used with tight-binding (Wannier) Hamiltonians produced by `wannier90 <http://www.wannier.org/>`__ or
 `FPLO <https://www.fplo.de/>`__. In addition, the following models are implemented:
 
-#. OpenMX closest Wannier functions (``openmx``): the Wannier Hamiltonian written by `OpenMX <https://www.openmx-square.org/>`__ 4.0 for non-collinear calculations (``CWF.Calc on``). See ``OPENMX.md`` in the code repository and the `Input page <https://github.com/zeleznyj/linres/wiki/Input>`__.
+#. OpenMX closest Wannier functions (``openmx``): the Wannier Hamiltonian written by `OpenMX <https://www.openmx-square.org/>`__ 4.0 for non-collinear calculations (``CWF.Calc on``). See `here <https://github.com/zeleznyj/linres/wiki/openmx_model>`__.
 #. `A simple tight-binding model <https://github.com/zeleznyj/linres/wiki/tb_model>`__. Note that this may not work in the new versions of the code.
 #. `A simple ferromagnetic model <https://github.com/zeleznyj/linres/wiki/Rashba_model>`__ with parabollic bands and Rashba and Dresselhaus spin-orbit coupling.
 #. `OpenMX non-orthogonal PAO model <https://github.com/zeleznyj/linres/wiki/OpenMX_PAO>`__ (``openmx_pao``): the response is calculated directly from an `OpenMX <https://www.openmx-square.org/>`__ calculation in its basis of non-orthogonal pseudo-atomic orbitals, without Wannierization.

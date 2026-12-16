@@ -303,7 +303,7 @@ OpenMX closest Wannier functions input
 
 The "openmx" model reads the file *System.CWF.Hop* written by OpenMX 4.0 for a non-collinear calculation with ``CWF.Calc on``. The
 model section can be generated with ``python3 python_scripts/openmx_cwf.py json System.CWF.Hop --out System.out --f-type 2``. See
-``OPENMX.md`` in the code repository for the required OpenMX settings. The parameters are given under an *openmx* keyword within the
+`here <https://github.com/zeleznyj/linres/wiki/openmx_model>`__ for the required OpenMX settings and a full description. The parameters are given under an *openmx* keyword within the
 "model" section:
 
 - **hop_file**: (Required) The *.CWF.Hop* file.
@@ -312,6 +312,7 @@ model section can be generated with ``python3 python_scripts/openmx_cwf.py json 
 - **positions_unit**: (default="ang") "ang", "a.u." or "frac" (fractional coordinates).
 - **fermi**: The Fermi level in eV. If given, the energies are shifted so that the Fermi level is zero.
 - **guiding**: (default="AO") The guiding functions used by OpenMX: "AO", "HO" or "MO". The spin operator is only available for "AO".
+- **placement**: (default="box") Where each H(R) is placed in real space: "box" = as written by OpenMX, "shortest" = at its shortest equivalent lattice vectors. See `here <https://github.com/zeleznyj/linres/wiki/openmx_model#placement-of-hr>`__.
 
 The lattice vectors are taken from the *.CWF.Hop* file.
 
