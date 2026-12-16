@@ -22,7 +22,7 @@ User guide: [OpenMX model](openmx_model).
 | `scf.SpinPolarization NC` | `read_hop` stops unless `SpinP_switch = 3` |
 | `CWF.Calc on` | writes `<System.Name>.CWF.Hop` |
 | `CWF.Guiding.Orbitals AO` | needed for `create_smat` (SHE, CISP, magnetic moments). With `HO`, H and v still work. `MO` files are not supported (section 8). |
-| odd `scf.Kgrid` | sets the R-box. If it is even, OpenMX 4.0 leaves one R value per even direction unfilled and some R have no −R partner: they are Hermitised. A warning is printed (only for `placement: "box"`). |
+| odd `scf.Kgrid` | sets the R-box. If it is even, OpenMX 4.0 leaves one R value per even direction unfilled and some R have no −R partner: they are Hermitised. A warning is printed. |
 
 ## 2. The `.CWF.Hop` file
 

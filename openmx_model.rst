@@ -174,7 +174,7 @@ rather than relying on either option.
 - The length is that of the lattice vector R. The positions of the atoms in the cell are not included (Wannier90 can include them with
   ``use_ws_distance``), so for several atoms per cell the distance between the two orbitals is not always the shortest one.
 - Use an odd ``scf.Kgrid`` with both options. For an even N, OpenMX 4.0 fills only N−1 of the N values of R along that direction,
-  so the Hamiltonian is incomplete and "shortest" cannot repair it. The warning about an even grid is printed only for "box".
+  so the Hamiltonian is incomplete and "shortest" cannot repair it. linres prints a warning in this case.
 - ``openmx_cwf.py`` (``eig``, ``check``, ...) always uses the OpenMX box.
 
 Conventions
