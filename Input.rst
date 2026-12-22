@@ -148,6 +148,22 @@ The individual keywords are:
         }
 
 - **zero_cutoff**: (default=1000) A numerical threshold. Two energies E_n, E_m are treated as degenerate when \|E_n - E_m\| / \|E_n + E_m\| is smaller than *zero_cutoff* times the machine precision (about 2e-16), and such pairs are skipped in the formulas that contain 1/(E_n - E_m). It is also the smallest allowed hbar*omega (relative to the machine precision) in formulas 101 and 102. Normally it does not need to be changed.
+- **adaptive**: (Optional, since version 0.7.0) Turns on adaptive integration: the *nk* grid is refined only in the parts of the Brillouin zone where it is needed. Without this key the uniform *nk* grid is used, as before. It is useful mainly for the interband formulas (11, 12, 101-104) with small gammas. For larger gammas, and for the Fermi surface formulas (1, 2, 3, 21-23), a uniform grid is the better choice. Example:
+
+    ::
+
+        "nk": 72,
+        "adaptive": { "tol": 1e-3 }
+
+  *nk* is then the starting grid. It must be even and at least 8 in all directions, and it still has to roughly resolve the bands. Two-dimensional grids such as [100,100,1] are therefore not supported. All the parameters are optional (use ``"adaptive": {}`` for the defaults):
+
+    * **tol**: (default=1e-3) Relative tolerance. This is a statistical estimate, the true error can be several times larger.
+    * **max_level**: (default=5) Maximum number of refinement levels, each of them halves the k-spacing. With 0 the uniform grid is used, but its difference from the *nk*/2 grid is also printed, which is a simple convergence check.
+    * **max_kpts**: (default=30 times the number of points of the *nk* grid) Limit for the total number of k-points, -1 means no limit. A warning is printed if the tolerance was not reached because of this limit.
+    * **formulas**: (default=the interband formulas) List of the formulas that control the refinement. The other formulas are evaluated on the same k-points.
+
+  The estimated errors are printed in the output before the results. Adaptive integration is only used in the "response" mode.
+
 - **k_resolved**: Input for printing out the k_resolved calculation. When 'mode': 'k_resolved' this outputs the k-resolved response formula. When 'mode': 'bands' and 'bands.mode' = 'k_resolved' this outputs the bands. So far, there are two modes implemented. It is possible to print the result on a 2d k mesh (plane) or on a 3d mesh. The number of k-points is specified with the normal nk parameter. The possible parameters are:
     * **dimension**: (default=3) 2 for 2d, 3 for 3d
     * **output_file**: (default='k_resolved') the name of the output file. Two files will be created one will have .out appended to the name, which contains the actual data in stream i/o format. The other ends with .spec, which contains some description of the data. By default, files k_resolved.out and k_resolved.spec are created.

@@ -130,7 +130,7 @@ Tests and examples
 ~~~~~~~~~~~~~~~~~~
 
 There are tests in the tests/ directory. These are intended mainly for development, but they can also serve as examples of how the code is
-used. The input files are located in tests/files/ and the reference outputs in tests/out_ref_<version> (the latest is tests/out_ref_0.5.0;
+used. The input files are located in tests/files/ and the reference outputs in tests/out_ref_<version> (the latest is tests/out_ref_0.7.0;
 the OpenMX tests are in tests/out_ref_openmx). You can run the tests with the script tests/run_tests.sh, from the tests directory:
 
 ::
@@ -145,7 +145,7 @@ You can run it with
 
 :: 
 
-    python3 check_results/check_results.py test_run out_ref_0.5.0
+    python3 check_results/check_results.py test_run out_ref_0.7.0
 
 You can also specify higher verbosity using -v 1. Sometimes the tests fail, simply due to rounding errors, check with -v 1 if that happens.
 The OpenMX tests are compared with ``python3 openmx/compare_outputs.py test_run out_ref_openmx``; the openmx_pao tests check themselves.
